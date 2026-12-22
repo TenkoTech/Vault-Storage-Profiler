@@ -1,0 +1,118 @@
+{
+  "id": "tenko.panel.journal",
+  "name": "Vault Storage Profiler layouts",
+  "version": "0.4.2",
+  "description": "Arrange the Vault Storage Profiler. Choose the details in its records, history and tracked files tables and the order of its Storage sections, with the charts and tracked files optional. Tenko reads every figure and keeps each total with its explanation.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {},
+  "contributes": {
+    "panelLayout": {
+      "widget": "tools",
+      "surface": "journal"
+    },
+    "widgets": [
+      {
+        "id": "tools",
+        "label": "Vault Storage Profiler layouts",
+        "icon": "layout",
+        "menus": [
+          "panel"
+        ],
+        "formFactors": [
+          "desktop"
+        ]
+      }
+    ],
+    "settings": {
+      "fields": [
+        {
+          "id": "layout",
+          "type": "select",
+          "label": "Layout",
+          "default": "tracked",
+          "options": [
+            {
+              "value": "tracked",
+              "label": "Tracked records"
+            },
+            {
+              "value": "space",
+              "label": "Storage review"
+            },
+            {
+              "value": "timeline",
+              "label": "History review"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "type": "select",
+          "label": "First shortcut",
+          "default": "layout",
+          "options": [
+            {
+              "value": "layout",
+              "label": "Follow the layout"
+            },
+            {
+              "value": "entities",
+              "label": "Records"
+            },
+            {
+              "value": "history",
+              "label": "Versions"
+            },
+            {
+              "value": "storage",
+              "label": "Disk usage"
+            },
+            {
+              "value": "refresh",
+              "label": "Reload"
+            }
+          ]
+        },
+        {
+          "id": "toolbar",
+          "type": "select",
+          "label": "Toolbar",
+          "default": "full",
+          "options": [
+            {
+              "value": "full",
+              "label": "All shortcuts in the layout"
+            },
+            {
+              "value": "compact",
+              "label": "First two shortcuts"
+            },
+            {
+              "value": "system",
+              "label": "Tenko labels and icons"
+            }
+          ]
+        }
+      ]
+    },
+    "orchestration": {
+      "intent": "storage-profiler",
+      "description": "Inspect vault storage usage, journal records and file size details in Vault Storage Profiler.",
+      "keywords": [
+        "vault storage profiler",
+        "storage usage",
+        "vault size",
+        "journal records",
+        "storage breakdown",
+        "disk usage"
+      ],
+      "domains": [
+        "vault",
+        "history",
+        "navigation"
+      ]
+    }
+  }
+}

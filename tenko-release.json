@@ -1,0 +1,74 @@
+{
+  "schema": "tenko.public-plugin/v1",
+  "id": "tenko.panel.journal",
+  "tag": "v0.4.2",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 32,
+      "sha256": "7dd2439768760670fa458f9401e5b006c1613ee91d1be347b7b6b57a215de9be"
+    },
+    {
+      "path": "Cargo.lock",
+      "bytes": 8595,
+      "sha256": "c0b32f7d7358b4d540bba52d55d42e64155d188f251742ecca11c3734a2f4efc"
+    },
+    {
+      "path": "Cargo.toml",
+      "bytes": 226,
+      "sha256": "a11f02ee91605a56ef19e840e726e8dec55172cebfdc95d37aa1d6c20ddde7ff"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2232,
+      "sha256": "b42fc558ded2c45471547122d1db2def34a0c2d68eb9618b87d58f914a68e4a3"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2985,
+      "sha256": "b61013500ebe1677d14f2c7051caf19d89672bdb55d98b3dcebcae3471f6ef12"
+    },
+    {
+      "path": "sdk/Cargo.toml",
+      "bytes": 144,
+      "sha256": "091eb9d6ccd9cdd0c5e327b810ec6eaefe330102cffa72f0b0b1d4a9666d929c"
+    },
+    {
+      "path": "sdk/src/lib.rs",
+      "bytes": 2888,
+      "sha256": "688ea88def868e37d90d27f41090253572dd5b13661f2af3934a792fecc2955a"
+    },
+    {
+      "path": "src/lib.rs",
+      "bytes": 9472,
+      "sha256": "26f442587d5428182a5666c021a7fd683590b4af66311f1705dfc9bddcf2b0e1"
+    },
+    {
+      "path": "wit/public-services-v1.wit",
+      "bytes": 483,
+      "sha256": "89825407bf93d0a591113bccbce670f7e3c4b2dc504f526b1f131faf7f5bc427"
+    },
+    {
+      "path": "wit/public-widget-v1.wit",
+      "bytes": 544,
+      "sha256": "f97ec5d5be70e32a58bb569d73c24142699305b515cd0a6261e204653ff935c9"
+    }
+  ],
+  "assets": [
+    {
+      "path": "4d4c7d77c439bba35a48d78519f5002bba0eb4108c93324b18501510500eda96.json",
+      "bytes": 27675,
+      "sha256": "4d4c7d77c439bba35a48d78519f5002bba0eb4108c93324b18501510500eda96"
+    },
+    {
+      "path": "tenko.panel.journal-0.4.2.tar.gz",
+      "bytes": 69086,
+      "sha256": "7c404f5558cb9189e01c2ef851426a071944c7b33363b9aa44d7e2bed9bcbc22"
+    }
+  ]
+}
