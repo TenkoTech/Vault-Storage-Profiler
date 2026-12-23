@@ -1,9 +1,24 @@
 {
   "id": "tenko.panel.journal",
   "name": "Vault Storage Profiler layouts",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Arrange the Vault Storage Profiler. Choose the details in its records, history and tracked files tables and the order of its Storage sections, with the charts and tracked files optional. Tenko reads every figure and keeps each total with its explanation.",
   "runtime": "wasm",
+  "activation": {
+    "commands": [
+      "tools.open"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings",
+      "vault",
+      "history"
+    ],
+    "optional": [
+      "sync"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "capabilities": {},
